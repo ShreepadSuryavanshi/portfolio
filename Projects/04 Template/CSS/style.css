@@ -1,0 +1,264 @@
+/* General */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+  padding: 60px 0;
+}
+
+/* Features Section */
+.features {
+  background-color: #f8f6fc;
+}
+
+.feature-card {
+  border: none;
+  border-left: 5px solid #d63384;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.icon {
+  font-size: 2rem;
+  color: #d63384;
+}
+
+/* Discover Section */
+.discover .icon {
+  font-size: 2rem;
+  color: #d63384;
+}
+
+.btn-pink {
+  background-color: #d63384;
+  color: white;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #b42b6b;
+}
+.text-purple {
+  color: #5e2ca5;
+}
+
+.text-pink {
+  color: #e91e63;
+}
+
+.nav-tabs .nav-link {
+  border: none;
+  background-color: #f3eafc;
+  color: #6c3483;
+  font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #ffffff;
+  border-bottom: 3px solid #e91e63;
+  font-weight: bold;
+  color: #5e2ca5;
+}
+
+.tab-content {
+  transition: all 0.3s ease-in-out;
+}
+/* Pricing Section */
+.pricing-section {
+  background: #fff;
+}
+.pricing-title {
+  color: #7d41bb;
+  font-size: 2.1rem;
+  letter-spacing: 0.5px;
+}
+.pricing-card {
+  background: #faf6fc;
+  border-radius: 20px;
+  padding: 38px 28px 28px 28px;
+  box-shadow: 0 8px 28px 0 rgba(179,133,232,.10);
+  transition: box-shadow .15s, transform .15s;
+  border: none;
+  margin-bottom: 20px;
+}
+.pricing-card.featured {
+  background: #fff;
+  box-shadow: 0 8px 32px 0 rgba(141,73,230,0.11), 0 10px 32px 0 rgba(233,67,138,0.08);
+  border: 2px solid #e9438a1c;
+  transform: scale(1.05);
+  z-index: 1;
+  position: relative;
+}
+.pricing-plan {
+  color: #b785e8;
+  font-weight: 500;
+  font-size: 0.98rem;
+  letter-spacing: 1px;
+}
+.pricing-amount {
+  color: #7d41bb;
+  font-weight: bold;
+  font-size: 2.65rem;
+  margin-bottom: 18px;
+}
+.pricing-amount .currency {
+  font-size: 1.3rem;
+  top: -0.2em;
+  left: -0.1em;
+  position: relative;
+}
+.pricing-amount .slash {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.pricing-features {
+  margin: 25px 0;
+  font-size: 1.05rem;
+  color: #6a5897;
+}
+.pricing-features li {
+  padding-bottom: 10px;
+}
+.pricing-features .text-muted {
+  color: #d3c8e8 !important;
+  text-decoration: line-through;
+  font-style: italic;
+}
+.pricing-btn {
+  background: linear-gradient(90deg, #e9438a, #b269fd 90%);
+  color: #fff;
+  border: none;
+  border-radius: 0.8rem;
+  padding: 12px 0;
+  font-weight: 500;
+  letter-spacing: 0.7px;
+  font-size: 1.07rem;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 12px 0 rgba(233,67,138,0.07);
+}
+.pricing-btn:hover {
+  background: linear-gradient(90deg, #ce3985, #9350e4 100%);
+  color: #fff;
+}
+@media (max-width: 767.98px) {
+  .pricing-card.featured {
+    transform: none;
+  }
+  .pricing-card {
+    padding: 28px 12px 20px 12px;
+  }
+}
+/* Download Anywhere Section */
+.download-section {
+  background: linear-gradient(135deg, #7e57c2 0%, #ea3b8b 100%);
+  min-height: 100vh;
+}
+.download-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(2px);
+  border-radius: 1.8rem;
+  box-shadow: 0 8px 44px 0 rgba(90,26,180, 0.10);
+  max-width: 440px;
+  margin: 64px auto;
+}
+.download-icon {
+  background: #faf6fc;
+  width: 64px;
+  height: 64px;
+  border-radius: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e9438a;
+  box-shadow: 0 3px 16px 0 rgba(100,16,120,0.10);
+}
+.download-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #fff;
+}
+.download-desc {
+  color: #ede7f6;
+  font-size: 1.08rem;
+}
+.store-btn {
+  display: inline-block;
+  min-width: 170px;
+  font-weight: 500;
+  padding: 10px 0;
+  border-radius: 30px;
+  border: 0;
+  background: rgba(255,255,255,0.94);
+  color: #70189b;
+  font-size: 1rem;
+  letter-spacing: 0.2px;
+  box-shadow: 0 2px 18px 0 rgba(233,67,138,0.07);
+  transition: background .18s, color .18s;
+}
+.store-btn:hover, .store-btn:focus {
+  color: #fff;
+}
+.appstore-btn {
+  background: linear-gradient(90deg, #eadcff 60%, #ffe9ef 130%);
+}
+.appstore-btn:hover, .appstore-btn:focus {
+  background: linear-gradient(90deg, #ab7fd4 55%, #e9438a 140%);
+}
+.googleplay-btn {
+  background: linear-gradient(90deg, #fbe9e7 60%, #e5f3f4 130%);
+}
+.googleplay-btn:hover, .googleplay-btn:focus {
+  background: linear-gradient(90deg, #43e95b 0%, #e9438a 155%);
+  color: #fff;
+}
+.download-note {
+  color: #eadcff !important;
+  font-size: 0.93rem;
+}
+
+/* Footer Section */
+.footer-section {
+  background: #fff;
+  border-top: 1px solid #ededfc;
+}
+.footer-contact {
+  color: #a78cc8;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+.footer-social {
+  display: inline-block;
+  background: #faf6fc;
+  border-radius: 8px;
+  padding: 7px 13px;
+  color: #b785e8;
+  margin: 0 2px;
+  font-size: 1.17rem;
+  transition: background .17s, color .17s;
+  box-shadow: 0 2px 7px 0 rgba(179,133,232,0.07);
+}
+.footer-social:hover {
+  background: #e9438a;
+  color: #fff;
+}
+@media (max-width: 575.98px) {
+  .download-card {
+    padding: 1.3rem 0.7rem;
+    margin: 32px auto;
+  }
+  .footer-contact {
+    font-size: 0.93rem;
+  }
+}

@@ -1,0 +1,111 @@
+.navbar {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3));
+}
+.navbar-brand, .nav-link {
+    color: rgb(0, 0, 0) !important;
+}
+.nav-link:hover {
+    color: #ff0000 !important;
+}
+
+.img-hover img {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.img-hover:hover img {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.text{
+    text-decoration: none;
+    color: black;
+}
+
+.text:hover{
+    color: #b3965a;
+}
+
+.contact-section {
+    position: relative;
+    background: url('../Images/Background/footer.jpg') no-repeat center center/cover;
+    color: white;
+}
+.contact-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 20, 50, 0.7);
+}
+.contact-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 0;
+}
+.footer {
+    background: #092c4c;
+    color: white;
+    padding: 40px 0;
+}
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: white;
+}
+.subscribe-input {
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: none;
+}
+.subscribe-btn {
+    border-radius: 30px;
+    background: #c5a47e;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+}
+
+.about-section {
+    position: relative;
+    background: url('../Images/Background/background-about_awards.jpg') no-repeat center center/cover;
+    height: 300px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.about-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 50, 0.5);
+}
+.about-content {
+    position: relative;
+    text-align: center;
+}
+
+.image-hover img {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+.image-hover img:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.card {
+    border: none;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.carousel-indicators button {
+    background-color: #c4a47c;
+}
+.texts{
+    text-decoration: none;
+    color: white;
+}
+.texts:hover{
+    text-decoration: underline;
+}

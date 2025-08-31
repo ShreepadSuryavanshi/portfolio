@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Escapium</title>
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-DQvkBjpPgn7RC31MCQoOeC9TI2kdqa4+BSgNMNj8v77fdC77Kj5zpWFTJaaAoMbC" crossorigin="anonymous">
+</head>
+<body class="bg-dark text-white">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+    <a class="navbar-brand" href="#"><img src="./Images/Illustration/logo.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="#">home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">about</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">features</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">rooms</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">booking</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">blog</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">contacts</a>
+            </li>
+        </ul>
+        <div class="d-flex align-items-center">
+            <button class="btn btn-book me-3 text-white">Book Now!</button>
+            <a href="#" class="text-white me-3"><i class="bi bi-search"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-person"></i> SIGN IN</a>
+        </div>
+    </div>
+</nav>
+
+<div id="escapeCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <img src="./Images/Background/slide-1.jpg" class="d-block w-100" alt="Escape in 60 mins">
+            <div class="carousel-caption">
+                <h1>Escape in 60 mins?</h1>
+                <a href="#" class="btn btn-light">VIEW OUR ROOMS</a>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <img src="./Images/Background/slide-2.jpg" class="d-block w-100" alt="You Are Locked In">
+            <div class="carousel-caption">
+                <h1>You Are Locked In!</h1>
+                <a href="#" class="btn btn-light">VIEW OUR ROOMS</a>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <img src="./Images/Background/slide-3.jpg" class="d-block w-100" alt="Solve the Mystery">
+            <div class="carousel-caption">
+                <h1>Solve the Mystery</h1>
+                <a href="#" class="btn btn-light">VIEW OUR ROOMS</a>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+            <img src="./Images/Background/slide-4.jpg" class="d-block w-100" alt="Solve the Mystery">
+            <div class="carousel-caption">
+                <h1>Solve the Mystery</h1>
+                <a href="#" class="btn btn-light">VIEW OUR ROOMS</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#escapeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#escapeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+
+        <div class="container py-5 bg-dark text-white">
+            <div class="divider"></div>
+            <h2 class="text-center fw-bold mb-4">Featured Rooms</h2>
+            <div class="row gy-4">
+
+                <!-- Room 1 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-0">
+                        <img src="./Images/Illustration/room-list-1.jpg" class="card-img" alt="Magic Emporium">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                            <div>
+                                <span class="text-danger">🔒🔒🔒</span>
+                                <span class="text-secondary">🔒🔒</span>
+                            </div>
+                            <h3 class="fw-bold mt-2">Magic Emporium</h3>
+                            <p>👥 2-3 ⏳ 60 📍 NEW YORK 3031</p>
+                            <p class="text-white">Aenean turpis dolor, ornare sed imperd id, pulvinar eu massa. Nulla accumsan lorem convallis tellus faucibus, eu laoreet. Sed vitae purus.</p>
+                            <a href="#" class="btn btn-danger">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-0">
+                        <img src="./Images/Illustration/room-list-2.jpg" class="card-img" alt="Haunted Mansion">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                            <div>
+                                <span class="text-danger">🔒🔒🔒🔒</span>
+                                <span class="text-secondary">🔒</span>
+                            </div>
+                            <h3 class="fw-bold mt-2">The Cure</h3>
+                            <p>👥 4-6 ⏳ 75 📍 New York 3031</p>
+                            <p class="text-white">Aenean turpis dolor, ornare sed imperd id, pulvinar eu massa. Nulla accumsan lorem convallis tellus faucibus, eu laoreet. Sed vitae purus.</p>
+                            <a href="#" class="btn btn-danger">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="col-md-4">
+                    <div class="card bg-dark text-white border-0">
+                        <img src="./Images/Illustration/room-list-3.jpg" class="card-img" alt="Secret Laboratory">
+                        <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                            <div>
+                                <span class="text-danger">🔒🔒</span>
+                            </div>
+                            <h3 class="fw-bold mt-2">Burlesque</h3>
+                            <p>👥 3-5 ⏳ 90 📍 New York 3031</p>
+                            <p class="text-white">Aenean turpis dolor, ornare sed imperd id, pulvinar eu massa. Nulla accumsan lorem convallis tellus faucibus, eu laoreet. Sed vitae purus.</p>
+                            <a href="#" class="btn btn-danger">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- View More Rooms Button -->
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline-light">View More Rooms</a>
+            </div>
+        </div>
+
+
+    
+        <div class="container py-5">
+            <div class="divider"></div>
+            <h2 class="fw-bold mb-5 text-center">How it works</h2>
+            <div class="row text-center">
+                
+                <!-- Step 1 -->
+                <div class="col-md-4">
+                    <div class="icon-container">
+                        <span class="icon">🔒</span>
+                    </div>
+                    <h4 class="fw-bold">You Are Locked In</h4>
+                    <p class="text-white">You will bring nothing in, but the escape room will be filled with useful and sometimes irrelevant objects.</p>
+                </div>
+        
+                <!-- Step 2 -->
+                <div class="col-md-4">
+                    <div class="icon-container">
+                        <span class="icon">⏳</span>
+                    </div>
+                    <h4 class="fw-bold">The Clock Is Ticking...</h4>
+                    <p class="text-white">Can you puzzle your way to the intriguing conclusion and escape the room in 60 minutes?</p>
+                </div>
+        
+                <!-- Step 3 -->
+                <div class="col-md-4">
+                    <div class="icon-container">
+                        <span class="icon">💓</span>
+                    </div>
+                    <h4 class="fw-bold">Feel The Atmosphere</h4>
+                    <p class="text-white">The rooms are built to create an authentic experience with a fun atmosphere and strict attention to detail.</p>
+                </div>
+        
+            </div>
+        </div>
+        
+    
+
+    <div class="container py-5">
+        <h2 class="fw-bold mb-4 text-center">Testimonials</h2>
+        <div class="divider"></div>
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Testimonial 1 -->
+                <div class="carousel-item active">
+                    <div class="testimonial-card text-center">
+                        <p class="fst-italic">“My family and I had a spectacular experience here and they are above and beyond in customer service and entertainment.”</p>
+                        <img src="./Images/Illustration/comment-avatar-1.png" alt="Aaron" class="testimonial-img">
+                        <h6 class="fw-bold">AARON</h6>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="carousel-item">
+                    <div class="testimonial-card text-center">
+                        <p class="fst-italic">“This place is a blast, especially for groups! I loved seeing how group members of different personalities approached the puzzles.”</p>
+                        <img src="./Images/Illustration/comment-avatar-2.png" alt="Tiffany" class="testimonial-img">
+                        <h6 class="fw-bold">TIFFANY</h6>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="carousel-item">
+                    <div class="testimonial-card text-center">
+                        <p class="fst-italic">“Absolutely loved it! The atmosphere was immersive, and the puzzles were challenging but fun!”</p>
+                        <img src="./Images/Illustration/comment-avatar-1.png" alt="Michael" class="testimonial-img">
+                        <h6 class="fw-bold">MICHAEL</h6>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+
+    <div class="container py-5">
+        <h2 class="fw-bold text-center">Latest Blog Posts</h2>
+        <div class="divider"></div>
+        
+        <div class="row mt-4">
+            <!-- Blog Post 1 -->
+            <div class="col-md-4">
+                <div class="blog-card position-relative">
+                    <img src="./Images/Illustration/post-img-1-sm.jpg" alt="Kidnapped Game">
+                    <p class="blog-meta">Rooms</p>
+                    <h5 class="blog-title">Kidnapped Game Now Open</h5>
+                    <p class="text-secondary">Cras eu tristique tellus, sodales elementum turpis. Duis sed rhoncus nulla. Proin tincidunt, enim in elementum egestas, lectus tortor pellentesque.</p>
+                </div>
+            </div>
+
+            <!-- Blog Post 2 -->
+            <div class="col-md-4">
+                <div class="blog-card position-relative">
+                    <img src="./Images/Illustration/post-img-2-sm.jpg" alt="Escape Room">                    
+                    <p class="blog-meta">Basics</p>
+                    <h5 class="blog-title">What is an Escape Room?</h5>
+                    <p class="text-secondary">Cras eu tristique tellus, sodales elementum turpis. Duis sed rhoncus nulla. Proin tincidunt, enim in elementum egestas, lectus tortor pellentesque.</p>
+                </div>
+            </div>
+
+            <!-- Blog Post 3 -->
+            <div class="col-md-4">
+                <div class="blog-card position-relative">
+                    <img src="./Images/Illustration/post-img-3-sm.jpg" alt="Team Building">                   
+                    <p class="blog-meta">Basics</p>
+                    <h5 class="blog-title">Team Building</h5>
+                    <p class="text-secondary">Cras eu tristique tellus, sodales elementum turpis. Duis sed rhoncus nulla. Proin tincidunt, enim in elementum egestas, lectus tortor pellentesque.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="line mx-auto"></div>
+        <div class="container text-center mt-5">
+            <div class="divider"></div>
+            <h2 class="fw-bold">Photo Shots</h2>
+            <p class="text-danger"><a href="#">#escapium</a></p>
+        
+            <!-- Image Grid -->
+            <div class="row g-2 mt-3">
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-1.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️270 &nbsp; 💬30</div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-2.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️246 &nbsp; 💬22</div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-3.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️256 &nbsp; 💬28</div>
+                </div>
+                <div class="col-md-3 position-relative">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-4.jpg" class="img-fluid rounded border-highlight"></a>
+                    <div class="overlay">
+                        ❤️ 246 &nbsp; 💬 22
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-5.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️290 &nbsp; 💬12</div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-6.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️266 &nbsp; 💬32</div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-7.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️249 &nbsp; 💬29</div>
+                </div>
+                <div class="col-md-3">
+                    <a href="#"><img src="./Images/Illustration/insta-shot-8.jpg" class="img-fluid rounded"></a>
+                    <div class="overlay">❤️241 &nbsp; 💬21</div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid d-flex justify-content-center align-items-center vh-100">
+            <div class="col-md-6 col-lg-5 contact-form">
+                <div class="divider"></div>
+                <h1 class="form-title">Get In Touch</h1>
+                <form>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Your Name...">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email Address...">
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="4" placeholder="Your Message..."></textarea>
+                    </div>
+                    <div class="text-start">
+                        <button type="submit" class="btn send-btn">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="container mt-5 text-center">
+            <div class="divider"></div>
+            <h2 class="fw-bold">Ready For The Escape?</h2>
+            <p class="text-white">Escape Room gives you the opportunity to have fun</p>
+            <a href="#" class="btn btn-danger">Book Your Escape</a>
+        </div>
+        <footer class="footer text-light text-center text-md-start">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="divider"></div>
+                        <h5>Our Address</h5>
+                        <p>Escape Room Ltd.<br>2390 RoadHill St., Suite 100<br>North Downtown, NY 82153</p>
+                        <p>Email: <a href="mailto:info@escapium.com">info@escapium.com</a></p>
+                        <p>Tel: +1 800 900 1248</p>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="divider"></div>
+                        <h5>Useful Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Gallery</a></li>
+                            <li><a href="#">Plan an Event</a></li>
+                            <li><a href="#">Pricing Packages</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="divider"></div>
+                        <h5>Working Hours</h5>
+                        <p>Monday: 6pm - 11pm</p>
+                        <p>Tuesday: 5pm - 11pm</p>
+                        <p>Wednesday: Closed</p>
+                        <p>Thursday: 6pm - 11pm</p>
+                        <p>Friday: 2pm - 11pm</p>
+                        <p>Saturday: 11am - 11pm</p>
+                        <p>Sunday: 11am - 9pm</p>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="divider"></div>
+                        <h5>Social Links</h5>
+                        <div class="social-icons">
+                            <a href="#"><img src="./Images/Illustration/facebook.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/twitter.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/1298747_instagram_brand_logo_social media_icon.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/trip advisor.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/yelp.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/youtube.png" alt=""></a>
+                            <a href="#"><img src="./Images/Illustration/1851690_g+_google_google+_media_network_icon.png" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <hr class="mt-4">
+                <div class="text-center">
+                    <img src="./Images/Illustration/footer-logo.png" alt="">
+                    <p>Copyright © 2020 Escapium | All Rights Reserved</p>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js" integrity="sha384-YUe2LzesAfftltw+PEaao2tjU/QATaW/rOitAq67e0CT0Zi2VVRL0oC4+gAaeBKu" crossorigin="anonymous"></script>
+</body>
+</html>

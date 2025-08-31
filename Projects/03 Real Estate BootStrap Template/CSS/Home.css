@@ -1,0 +1,261 @@
+.navbar {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3));
+}
+.navbar-brand, .nav-link {
+    color: rgb(0, 0, 0) !important;
+}
+.nav-link:hover {
+    color: #ff0000 !important;
+}
+
+.carousel-item {
+    position: relative;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+.carousel-caption {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    text-align: left;
+    max-width: 40%;
+}
+.carousel-caption h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.carousel-caption .btn {
+    background-color: #c4a47c;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+}
+
+.about-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.subheading {
+    color: #a58a69;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.title {
+    color: #0d2545;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.stat-box {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 64px;
+    font-weight: 600;
+    color: #b49b7f;
+}
+
+p {
+    font-size: 14px;
+    color: #222;
+    font-weight: 500;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.text-muted {
+    color: #b09778 !important;
+}
+
+h2 {
+    color: #0c2c4b;
+}
+
+.custom-hr {
+    border: none;
+    height: 2px;
+    background-color: #b09778;
+    width: 120px;
+    margin-left: auto;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.project-card img {
+    width: 100%;
+    display: block;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 15px;
+}
+
+.overlay h4 {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.overlay p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.project-number {
+    font-size: 2rem;
+    font-weight: bold;
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+}
+
+.awards-section {
+    background-color: #0c2c4b;
+    color: #fff;
+}
+
+.text-muted {
+    color: #b09778 !important;
+}
+
+.award-item {
+    padding: 20px;
+}
+
+.year {
+    font-size: 14px;
+    color: #b09778;
+}
+
+h5 {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.award-desc {
+    font-size: 14px;
+    color: #ddd;
+}
+
+.text-primary {
+    color: #0D3B66;
+}
+
+.carousel-control-prev-icon, 
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+}
+
+.left-section {
+    background-color: #0E2A47;
+}
+
+.small-text {
+    letter-spacing: 1px;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.8);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.explore {
+    text-decoration: none;
+    font-weight: bold;
+    color: #b3965a;
+}
+
+.explore:hover {
+    text-decoration: underline;
+}
+
+.text{
+    text-decoration: none;
+    color: black;
+}
+
+.text:hover{
+    color: #b3965a;
+}
+
+.img-hover img {
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.img-hover:hover img {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.contact-section {
+    position: relative;
+    background: url('../Images/Background/footer.jpg') no-repeat center center/cover;
+    color: white;
+}
+.contact-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 20, 50, 0.7);
+}
+.contact-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 0;
+}
+.footer {
+    background: #092c4c;
+    color: white;
+    padding: 40px 0;
+}
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.footer a:hover {
+    color: white;
+}
+.subscribe-input {
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: none;
+}
+.subscribe-btn {
+    border-radius: 30px;
+    background: #c5a47e;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 20px;
+}
